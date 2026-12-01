@@ -1,0 +1,18 @@
+.env
+
+/Data/Succeeded/*
+/Data/Failed/*
+/Data/Logs/*
+/Data/ASWS_Dashboards/*
+/Data/Temp/External*
+
+/Batch_Files/*
+!/Batch_Files/Batch Files.txt
+
+/AQ_Logs/*
+
+Python_Scripts/Import/Config/bcmoe_key*
+Python_Scripts/Aq_Alerts/gw_contacts.csv
+
+
+*/__pycache__

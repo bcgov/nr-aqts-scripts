@@ -1,0 +1,36 @@
+site,fileFilter,active,datasets,indexCol,columnIndex
+08MH0006,168StCanal,Active,HG.Telemetry,0,0;1
+08MH0007,192StSouth,Active,HG.Telemetry,0,0;1
+08MH0008,68AveDitch,Active,HG.Telemetry,0,0;1
+08MH0009,Archibald,Active,HG.Telemetry,0,0;1
+08MH0010,BearAt152,Active,HG.Telemetry,0,0;1
+08MH0011,BearAtKingGeorge,Active,HG.Telemetry,0,0;1
+08MH0012,ChantrellAt32,Active,HG.Telemetry,0,0;1
+08MH0027,CoS_AMF_Anderson,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0028,CoS_AMF_BolivarCreek,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0029,CoS_AMF_BonAccordCreek,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0030,CoS_AMF_Burrows,no,HG.Telemetry,0,0;1
+08MH0031,CoS_AMF_Cougar,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0032,CoS_AMF_Erikson,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0033,CoS_AMF_Eugene,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0034,CoS_AMF_Fergus,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0035,CoS_AMF_LeoranBrk,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0036,CoS_AMF_Peacock,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0037,CoS_AMF_RobsonCreek,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0038,CoS_AMF_Sam Hill,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0039,CoS_AMF_UpperMcLellan,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0040,CoS_AMF_WalnutCr,no,HG.Telemetry;QR.Telemetry,0,0;1;2
+08MH0013,Elgin,Active,HG.Telemetry,0,0;1
+08MH0014,LatimerAt192,Active,HG.Telemetry,0,0;1
+08MH0015,LatimerAtHarvie,Active,HG.Telemetry,0,0;1
+08MH0016,LittleCampbell,Active,HG.Telemetry,0,0;1
+08MH0017,MahoodAt144,Active,HG.Telemetry,0,0;1
+08MH0018,Morgan,Active,HG.Telemetry,0,0;1
+08MH0019,Nicomekl Sea Dam DS,Active,HG.Telemetry,0,0;1
+08MH0020,Nicomekl Sea Dam_US,Active,HG.Telemetry,0,0;1
+08MH0021,NorthCreekAtFraserHwy,Active,HG.Telemetry,0,0;1
+08MH0022,QuibbleAt88,Active,HG.Telemetry,0,0;1
+08MH0023,SerpentineAt104,Active,HG.Telemetry,0,0;1
+08MH0024,SerpentineAt168,Active,HG.Telemetry,0,0;1
+08MH0025,SerpentineAtHwy10,Active,HG.Telemetry,0,0;1
+08MH0026,SlopeStabilityGauge,Active,HG.Telemetry,0,0;1

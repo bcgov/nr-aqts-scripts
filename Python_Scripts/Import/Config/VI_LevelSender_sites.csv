@@ -1,0 +1,15 @@
+site,fileFilter,active,datasets,indexCol,columnIndex
+08HB0010,303977 LS Report*_L1_,Inactive,TW.Telemetry;HG.Telemetry;Bvolt.Telemetry,0,0;1;2;3
+08HB0010,303977 LS Report*_L2_,Inactive,TA.Telemetry;Pbar.Telemetry,0,0;1;2
+08HA0020,284179 LS Report*_L1_,Inactive,TW.Telemetry;HG.Telemetry;Bvolt.Telemetry,0,0;1;2;3
+08HA0020,284179 LS Report*_L2_,Inactive,TA.Telemetry;Pbar.Telemetry,0,0;1;2
+08HA0026,302674 LS Report*_L1_,Inactive,TW.Telemetry;HG.Telemetry;Bvolt.Telemetry,0,0;1;2;3
+08HA0026,302674 LS Report*_L2_,Inactive,TA.Telemetry;Pbar.Telemetry,0,0;1;2
+08HA0020,302675 LS Report*_L1_,Inactive,TW.Telemetry;HG.Telemetry;Bvolt.Telemetry,0,0;1;2;3
+08HA0020,302675 LS Report*_L2_,Inactive,TA.Telemetry;Pbar.Telemetry,0,0;1;2
+08HA0022,284457 LS Report*_L1_,Active,TW.Telemetry;HG.Telemetry;Bvolt.Telemetry,0,0;1;2;3
+08HA0022,284457 LS Report*_L2_,Active,TA.Telemetry;Pbar.Telemetry,0,0;1;2
+08HB0037,284454 LS Report*_L1_,Active,TW.Telemetry;HG.Telemetry;Bvolt.Telemetry,0,0;1;2;3
+08HB0037,284454 LS Report*_L2_,Active,TA.Telemetry;Pbar.Telemetry,0,0;1;2
+08HA0038,284447 LS Report*_L1_,Active,TW.Telemetry;HG.Telemetry;Bvolt.Telemetry,0,0;1;2;3
+08HA0038,284447 LS Report*_L2_,Active,TA.Telemetry;Pbar.Telemetry,0,0;1;2

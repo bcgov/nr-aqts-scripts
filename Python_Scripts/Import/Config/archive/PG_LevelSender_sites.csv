@@ -1,0 +1,5 @@
+site,fileFilter,active,datasets,index,columnIndex
+08JC0018,302281 LS Report*_L1_,Active,TW.Telemetry;HG.Telemetry_Uncompensated;Cond.Telemetry;VB.Telemetry,0,0;1;2;3;4
+08JC0018,302281 LS Report*_L2_,Active,TA.Telemetry;PA.Telemetry,0,0;1;2
+08JC0019,302276 LS Report*_L1_,Active,TW.Telemetry;HG.Telemetry_Uncompensated;Cond.Telemetry;VB.Telemetry,0,0;1;2;3;4
+08JC0020,302276 LS Report*_L2_,Active,TW.Telemetry;HG.Telemetry_Uncompensated;Cond.Telemetry,0,0;1;2;3

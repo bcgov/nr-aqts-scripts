@@ -1,0 +1,6 @@
+site,fileFilter,active,datasets,indexCol,columnIndex,note
+08MH0052,302993 LS Report*_L1_,Active,TW.Telemetry;HG.Telemetry;Bvolt.Telemetry,0,0;1;2;3,Partington
+08MH0056,303476 LS Report*_L1_,Active,TW.Telemetry;HG.Telemetry;Bvolt.Telemetry,0,0;1;2;3,Silverdale
+08MF0004,XXXXXX LS Report*_L1_,Active,TW.Telemetry;HG.Telemetry;Bvolt.Telemetry,0,0;1;2;3,Elk
+08MH0061,302996 LS Report*_L1_,Active,TW.Telemetry;HG.Telemetry,0,0;1;2,Waechter
+08MH0063,304115 LS Report*_L1_,Active,TW.Telemetry;HG.Telemetry,0,0;1;2,Pepin

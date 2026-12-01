@@ -1,0 +1,5 @@
+﻿site,site_aq,active,ts_sets,index_col,dat_cols
+chris_creek,3B28P,active,Precip Total.Telemetry;TA.Telemetry;RH.Telemetry;Wind Vel.Telemetry;Wind Dir.Telemetry;SD.Telemetry;Solar Rad.Telemetry,DateTimeString,DateTimeString;Precipitation;AirTemperature;RelativeHumidity;WindSpeed;WindDirection;SnowDepth;SolarRadiation
+martins_gulch,3B29P,active,Precip Total.Telemetry;TA.Telemetry;RH.Telemetry;Wind Vel.Telemetry;Wind Dir.Telemetry;SD.Telemetry;Solar Rad.Telemetry,DateTimeString,DateTimeString;Precipitation;AirTemperature;RelativeHumidity;WindSpeed;WindDirection;SnowDepth;SolarRadiation
+north_basin,3B30P,active,Precip Total.Telemetry;TA.Telemetry;RH.Telemetry;Wind Vel.Telemetry;Wind Dir.Telemetry;SD.Telemetry;Solar Rad.Telemetry,DateTimeString,DateTimeString;Precipitation;AirTemperature;RelativeHumidity;WindSpeed;WindDirection;SnowDepth;SolarRadiation
+survey_mtn,3B31P,active,Precip Total.Telemetry;TA.Telemetry;RH.Telemetry;Wind Vel.Telemetry;Wind Dir.Telemetry;SD.Telemetry;SW.Telemetry;Solar Rad.Telemetry,DateTimeString,DateTimeString;Precipitation;AirTemperature;RelativeHumidity;WindSpeed;WindDirection;SnowDepth;SnowWaterEquivalent;SolarRadiation
