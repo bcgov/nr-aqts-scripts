@@ -1,0 +1,22 @@
+site,fileFilter,active,datasets,index,columnIndex
+08NM0006,Discharge.Coldstream Creek Time Series@08NM589,Active,QR.Working@08NM0006,0,0;1
+08NM0006,Water Level.Calculated@08NM589,Active,HG.Working@08NM0006,0,0;1
+08NM0006,Water Temp.Logger@08NM589,Active,TW.Logger@08NM0006,0,0;1
+08NM0010,Discharge.McDougall at Jennens@08NM590,Active,QR.Working@08NM0010,0,0;1
+08NM0010,Water Level.Calculated@08NM590,Active,HG.Working@08NM0010,0,0;1
+08NM0010,Water Temp.Logger@08NM590,Active,TW.Logger@08NM0010,0,0;1
+08NM0019,Discharge.MissionatKLOCreek@08NM558,Active,QR.Working@08NM0019,0,0;1
+08NM0019,Water Level.Calculated@08NM558,Active,HG.Working@08NM0019,0,0;1
+08NM0019,Water Temp.Logger@08NM558,Active,TW.Logger@08NM0019,0,0;1
+08NM0033,Discharge.Discharge@08NM587,Active,QR.Working@08NM0033,0,0;1
+08NM0033,Water Level.Calculated@08NM587,Active,HG.Working@08NM0033,0,0;1
+08NM0033,Water Temp.Logger@08NM587,Active,TW.Logger@08NM0033,0,0;1
+08NM0011,Discharge.McDougall at Bartley Discharge Derived@08NM591,Active,QR.Working@08NM0011,0,0;1
+08NM0011,Water Level.Calculated@08NM591,Active,HG.Working@08NM0011,0,0;1
+08NM0011,Water Temp.Logger@08NM591,Active,TW.Logger@08NM0011,0,0;1
+08NM0046,Discharge.calculated@08NM710,Active,QR.Working@08NM0046,0,0;1
+08NM0046,Water Level.Calculated@08NM710,Active,HG.Working@08NM0046,0,0;1
+08NM0046,Water Temp.Logger@08NM710,Active,TW.Logger@08NM0046,0,0;1
+08NM0047,Discharge.calculated@08NM698,Active,QR.Working@08NM0047,0,0;1
+08NM0047,Water Level.Calculated@08NM698,Active,HG.Working@08NM0047,0,0;1
+08NM0047,Water Temp.Logger@08NM698,Active,TW.Logger@08NM0047,0,0;1

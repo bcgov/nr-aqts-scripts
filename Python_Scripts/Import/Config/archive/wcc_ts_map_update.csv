@@ -1,0 +1,28 @@
+Name,Column,Import,Parameter,Descriptor,Comments,CC-002,SC-001,CC-003,HG-001,HG-003,VI-008,VI-012,CC-001,CC-005,CC-004,VI-013,SC-002,VI-015,CC-016,CC-017,VI-018
+air_temp,1,Y,AT,Telemetry,,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y
+rh,2,Y,XR,Telemetry,,Y,Y,Y,Y,Y,Y,N,Y,Y,Y,Y,Y,Y,Y,Y,Y
+wind_spd,3,Y,WindSpeed,Telemetry,,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y
+wind_spd_max,4,Y,UP,Telemetry,,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y
+wind_dir,5,Y,UD,Telemetry,,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y
+snow,6,Y,SD,Telemetry,,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y
+swe,7,Y,SWE,Telemetry,,N,N,Y,N,N,N,N,N,Y,Y,Y,Y,Y,Y,Y,Y
+rain,8,Y,PP,Telemetry_Rain,Tipping bucket increase over the last hour,Y,Y,Y,Y,Y,Y,N,Y,Y,Y,Y,Y,Y,Y,Y,Y
+precip,9,Y,PP,Telemetry_Precip,Precip pipe depth increase over the last hour,Y,Y,Y,N,N,N,N,Y,Y,Y,N,Y,Y,Y,Y,Y
+lys,10,N,,,,N,N,N,N,N,Y,N,N,N,N,N,N,N,N,N,N
+bp,11,Y,PA,Telemetry,,Y,Y,Y,N,N,N,N,Y,Y,Y,Y,Y,Y,Y,Y,Y
+solar,12,Y,RW,Telemetry,,Y,Y,Y,Y,Y,Y,Y,Y,N,Y,Y,Y,Y,N,N,N
+solar_sw_upper,13,Y,RW,Telemetry_sw_upper,,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y
+solar_sw_lower,14,Y,RW,Telemetry_sw_lower,,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y
+solar_lw_upper,15,Y,RW,Telemetry_lw_upper,,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y
+solar_lw_lower,16,Y,RW,Telemetry_lw_lower,,N,N,N,N,N,N,N,N,N,N,N,N,N,Y,Y,Y
+battery,17,Y,VB,Telemetry,,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y,Y
+total_rain,18,Y,PC,Telemetry_Rain,,Y,Y,Y,Y,Y,Y,N,Y,Y,Y,Y,Y,Y,Y,Y,Y
+total_precip,19,Y,PC,Telemetry_Precip,,Y,N,Y,N,N,N,N,Y,Y,Y,N,Y,Y,Y,Y,Y
+rain_12,20,Y,PC,Telemetry_Rain_12Hr,Cumulative tipping bucket precip over the last 12 hours,Y,Y,Y,Y,Y,Y,N,Y,Y,Y,Y,Y,Y,Y,Y,Y
+rain_24,21,Y,PC,Telemetry_Rain_24Hr,Cumulative tipping bucket precip over the last 24 hours,Y,Y,Y,Y,Y,Y,N,Y,Y,Y,Y,Y,Y,Y,Y,Y
+rain_48,22,Y,PC,Telemetry_Rain_48Hr,Cumulative tipping bucket precip over the last 48 hours,Y,Y,Y,Y,Y,Y,N,Y,Y,Y,Y,Y,Y,Y,Y,Y
+rain_72,23,Y,PC,Telemetry_Rain_72Hr,Cumulative tipping bucket precip over the last 72 hours,Y,Y,Y,Y,Y,Y,N,Y,Y,Y,Y,Y,Y,Y,Y,Y
+precip_12,24,Y,PC,Telemetry_Precip_12Hr,Cumulative precip pipe depth increase over the last 12 hours,Y,N,Y,N,N,N,N,Y,Y,Y,N,Y,Y,Y,Y,Y
+precip_24,25,Y,PC,Telemetry_Precip_24Hr,Cumulative precip pipe depth increase over the last 24 hours,Y,N,Y,N,N,N,N,Y,Y,Y,N,Y,Y,Y,Y,Y
+precip_48,26,Y,PC,Telemetry_Precip_48Hr,Cumulative precip pipe depth increase over the last 48 hours,Y,N,Y,N,N,N,N,Y,Y,Y,N,Y,Y,Y,Y,Y
+precip_72,27,Y,PC,Telemetry_Precip_72Hr,Cumulative precip pipe depth increase over the last 72 hours,Y,N,Y,N,N,N,N,Y,Y,Y,N,Y,Y,Y,Y,Y

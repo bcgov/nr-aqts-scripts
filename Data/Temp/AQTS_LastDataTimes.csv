@@ -1,0 +1,44 @@
+TimeSeries,Location,LastDataTime,LastModTime
+Discharge.Telemetry@08HC0003,Close Creek on Meare's Island,2024-04-20 23:00:00-08:00,2024-04-21 02:10:27-08:00
+Stage.Telemetry@08NM0034,Ellison Lake near Outlet,2024-07-10 13:00:00-08:00,2025-07-03 12:54:26-08:00
+Stage.Telemetry@08HA0026,Sandhill Creek at Pat Bay Hwy,2025-03-14 00:36:15-07:00,2025-03-21 13:21:46-08:00
+Stage.Telemetry@08NM0032,Middle Vernon Creek at Reimche Road,2025-04-17 04:00:00-08:00,2025-04-17 05:13:20-08:00
+Stage.Telemetry@08MD0003,Fraser River Eddy Below Big Bar Slide,2026-04-24 13:30:00-08:00,2026-04-24 14:23:09-08:00
+Stage.Telemetry@08GB0001,Gray Creek at the intake,2026-06-29 07:00:00-08:00,2026-07-02 14:28:28-08:00
+Stage.Telemetry@08HB0022,Black Creek at Miracle Beach Drive,2026-09-29 11:00:13-08:00,2026-09-30 09:36:52-08:00
+Stage.Telemetry@08HA0022,Koksilah River at Trestle,2026-10-03 10:20:00-07:00,2026-10-03 10:15:30-08:00
+Stage.Telemetry@08MG0004,Miller Creek Basin,2026-11-12 02:35:00-08:00,2026-11-12 03:19:11-08:00
+Stage.Telemetry@08GA0005,Soames Creek,2026-11-16 09:20:00-08:00,2026-12-01 08:22:11-08:00
+Stage.Telemetry@08HB0013,Stamp River at Robertson Creek Hatchery,2026-11-20 04:01:00-08:00,2026-11-29 09:36:30-08:00
+Stage.Telemetry@08MD0002,Fraser River Upstream of Big Bar Slide,2026-11-30 16:15:00-08:00,2026-11-30 17:24:07-08:00
+Stage.Telemetry@08DC0002,DoS Bitter Creek,2026-11-30 16:15:00-08:00,2026-12-01 08:17:54-08:00
+Stage.Telemetry@08MH0004,Alouette River Pump Station - City of Pitt Meadows,2026-12-01 00:00:00-08:00,2026-12-01 05:17:32-08:00
+Stage.Telemetry@08MH0003,Pitt River at Fenton Pump Station,2026-12-01 00:00:00-08:00,2026-12-01 05:17:34-08:00
+Stage.Telemetry@08MH0005,Fraser River at Baynes Pump Station,2026-12-01 00:00:00-08:00,2026-12-01 05:17:33-08:00
+Stage.Telemetry@08NM0005,Upper Vernon Creek below Swalwell Lake,2026-12-01 02:20:59-08:00,2026-12-01 04:16:49-08:00
+Stage.Telemetry@08LC0001,Duteau at Whitevale Road (DUT1),2026-12-01 06:00:00-08:00,2026-12-01 07:21:11-08:00
+Stage.Telemetry@08HA0043,Cowichan_Riverbottom,2026-12-01 06:15:00-08:00,2026-12-01 07:16:30-08:00
+Stage.Telemetry@08MG0003,Green River at Nairn Falls,2026-12-01 07:00:00-08:00,2026-12-01 07:21:29-08:00
+Stage.Telemetry@08DC0001,DoS Bear River,2026-12-01 07:00:00-08:00,2026-12-01 08:17:52-08:00
+SD.Working@4D10P,Tumeka Creek,2026-12-01 15:00:00+00:00,2026-12-01 09:24:06-08:00
+SD.Working@4D17P,Forrest Kerr High Elevation Snow,2026-12-01 07:00:00-08:00,2026-12-01 09:23:54-08:00
+SD.Working@4D16P,Forrest Kerr Mid Elevation Snow,2026-12-01 08:00:00-08:00,2026-12-01 09:24:00-08:00
+Stage.Telemetry@08HA0041,CVRD_Shawnigan_Lake,2026-12-01 08:00:00-08:00,2026-12-01 09:23:20-08:00
+Stage.Telemetry@08NM0047,Shuttleworth Creek at Maple Street,2026-12-01 08:00:00-08:00,2026-12-01 09:26:06-08:00
+Stage.Telemetry@08MG0005,Birkenhead River ds of Owl Creek,2026-12-01 08:02:00-08:00,2026-12-01 09:29:19-08:00
+Stage.Telemetry@08NM0012,Mission Creek above Gordon Drive,2026-12-01 08:10:00-08:00,2026-12-01 09:25:58-08:00
+Stage.Telemetry@08NM0003,Vaseux Creek near the Mouth,2026-12-01 08:15:00-08:00,2026-12-01 09:26:10-08:00
+Stage.Telemetry@08NM0010,McDougall Creek near the Mouth,2026-12-01 08:15:00-08:00,2026-12-01 09:26:15-08:00
+Stage.Telemetry@08NM0065,Shorts at Fintry Bridge,2026-12-01 08:20:00-08:00,2026-12-01 09:26:39-08:00
+Stage.Telemetry@08NM0026,Naswhito Creek near the Mouth,2026-12-01 08:25:00-08:00,2026-12-01 09:26:04-08:00
+Stage.Telemetry@08MG0001,Lillooet River at FSR,2026-12-01 16:30:00+00:00,2026-12-01 09:29:08-08:00
+Stage.Telemetry@08NM0002,Equesis Creek near the Mouth,2026-12-01 08:30:00-08:00,2026-12-01 09:25:29-08:00
+Stage.Telemetry@08HB0021,French Creek at ds of Barclay Cres,2026-12-01 16:35:00+00:00,2026-12-01 09:28:38-08:00
+Stage.Telemetry@08HA0044,Cowichan_Quamichan,2026-12-01 08:35:00-08:00,2026-12-01 09:23:29-08:00
+Stage.Telemetry@08LG0006,Clapperton Creek near the Mouth (CLP2),2026-12-01 16:40:00+00:00,2026-12-01 09:28:48-08:00
+Stage.Telemetry@08HB0007,Haslam Creek near Rail Bridge,2026-12-01 16:40:00+00:00,2026-12-01 09:28:32-08:00
+Stage.Telemetry@08JC0008,Chilako River Upstream of Hwy 16 Bridge,2026-12-01 16:50:00+00:00,2026-12-01 09:28:46-08:00
+Stage.Telemetry@08HA0042,Cowichan_Clem_Clem,2026-12-01 09:00:00-08:00,2026-12-01 09:23:23-08:00
+Stage.Telemetry@08MG0002,Fitzsimmons Creek,2026-12-01 09:00:00-08:00,2026-12-01 09:27:07-08:00
+Stage.Telemetry@08HA0018,San Juan River at Bear Creek Main Bridge Crossing,2026-12-01 10:00:04-08:00,2026-12-01 09:36:20-08:00
+Stage.Telemetry@08MH0056,Silverdale Creek,2026-12-09 23:45:00-08:00,2026-12-01 09:38:17-08:00

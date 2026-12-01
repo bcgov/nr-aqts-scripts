@@ -1,0 +1,87 @@
+Batch Files:
+
+hourly_python_batch.bat
+*Run every hour :06
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\bch_ftp_import_prod.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\cvrd_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\DoS_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\gmail_LS_data_pull.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\VI_LS_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\SC_LS_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\CMH_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\Chilako_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\CoS_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\MR_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\OBWB_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\PM_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\RMoW_Fitzsimmons_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\Tofino_CloseCr_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\SCRD_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\DFO_BigBar_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\elk_grass_hobolink_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\CoK_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\CoP_ShellyCr_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\FLNROD_hobolink_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\ENV_LS_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\pvdd_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\FiveMileCreek_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\CRD_append.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\FW_append.py"
+
+daily_python_batch.bat
+*Run daily at 9:35 am
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\pull_DFO_pacfish_data.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Functions\file_cleanup_report.py"
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\VIU_append.py"
+
+hakai_import.bat
+*Run daily at 9:08 am
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\hakai_import.py"
+
+add_sig.bat
+*Run every hour :10
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\add_sig.py"
+
+agol_gw_output.bat
+*Run daily at 11:30 pm
+start <path to Python - env py13> "<root path>\Python_Scripts\AGOL\AGOLGWOutput.py"
+
+check_failed_reports.bat
+*Run daily at 7:00 am
+start <path to Python - env py13> "<root path>\Python_Scripts\WebPortal_Reports\CheckForMissingReports.py"
+
+daily_hyd_alert.bat
+*Run daily at 11:59 pm
+start <path to Python - env py13> "<root path>\Python_Scripts\Aq_Alerts\daily_hyd_alert.py"
+
+weekly_hyd_alert
+*Run Thursdays at 9:20 am 
+start <path to Python - env py13> "<root path>\Python_Scripts\Aq_Alerts\daily_hyd_alert.py"
+
+delete_old_logs.bat
+*Run first Tuesday of every month
+start <path to Python - env py13> "<root path>\Python_Scripts\Aq_Alerts\delete_logs.py"
+
+export_loc.bat
+*Run daily at 2:00 am
+start <path to Python - env py13> "<root path>\Python_Scripts\Metadata\export_loc.py"
+
+gw_alert.bat
+*Run every Monday at 4:45 am
+start <path to Python - env py13> "<root path>\Python_Scripts\Aq_Alerts\gw_alert.py"
+
+gw_alert_datareview.bat
+*Run monthly
+start <path to Python - env py13> "<root path>\Python_Scripts\Aq_Alerts\gw_alert_datareview.py"
+
+stale_data_alert.bat
+*Run daily at 11:00 am
+start <path to Python - env py13> "<root path>\Python_Scripts\Aq_Alerts\stale_data_alert.py"
+
+hydro_list.bat
+*Run daily at 2:00 am
+start <path to Python - env py13> "<root path>\Python_Scripts\WebPortal_Reports\Add_Hydro_ReportLists.py"
+
+fireweather.bat
+*Run daily at 11:50 pm
+start <path to Python - env py13> "<root path>\Python_Scripts\Import\FW_append.py"

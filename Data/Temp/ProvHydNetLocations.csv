@@ -1,0 +1,33 @@
+LOCATION_ID,LOCATION_NAME,ELEVATION,STATUS,LATITUDE,LONGITUDE,DESCRIPTION,DATE_ESTABLISHED
+08HB0007,Haslam Creek near Rail Bridge,,Active,49.060958,-123.880108,"Behind Jehovah's Witness Hall on Vowels Rd (rear parking lot).  OTT PLS-500 installed on metal plate in streambed and paired with FTS G5 logger and GOES telemetry.  Used for flood and drought response, environmental needs, water authorizations.",2016-05-16
+08HB0008,Rosewall Creek near HWY 19A Bridge,10,Active,49.455369,-124.775819," Downstream of hwy 19A bridge crossing (in park) at left bank.
+Currently monitored by PHP
+Previously monitored via partnership - BCCF and Fanny Bay Salmon Enhancement Society/Beaufort Watershed Stewards, MOE.  Logger operated 2012-2022.
+
+OTT PLS-500 logged by FTS Axiom G5 logger. Gauge enclosed on cabinet enclosure on concrete pad by pedestrian pathway,solar powered, GOES enabled.  Used for fish studies, water allocation, and long-term ambient trends.",2012-10-12
+08HB0021,French Creek ds of Barclay Cres,7,Active,49.344186,-124.370892,"
+Purpose: Real time hydrometric monitoring for environmental flows, fish habitat, flood impacts and representative basin for lower elevation watersheds on the east coast of Vancouver Island with no upland storage.  
+Equipment: OTT PLS-500 vented pressure transducer on GOES telemetry offset to local assumed datum.  
+Notes: 
+- Water temperature is available but may not represent stream conditions since it is derived from the pressure transducer which is embedded in the streambed.",2012-07-26
+08JC0002,Corkscrew Creek Downstream of Edwards Rd. Bridge Crossing,728,Active,53.8969,-124.1976,RESP:BCHYD,2015-06-19
+08JC0008,Chilako River Upstream of Hwy 16 Bridge Crossing,618,Active,53.808591,-122.991257,,2018-04-27
+08LG0006,Clapperton Creek near the Mouth (CLP2),637,Active,50.16363,-120.66948,"Clapperton Creek at HWY 5A bridge
+This station was operated between 2019-06-05 and 2024-10-09 by the Ministry of Forests, Lands and Natural Resources (FLNRO) and the Ministry of Water, Land, and Natural Resource Stewardship (WLRS). In the fall of 2024, operations were transitioned to the Ministry of Environment. New (PHP) equipment (OTT-PLS-500) and satellite telemetry was installed on June 11, 2025.  The data from this site is used to inform low flows/EFNs, flooding concerns/infrastructure, and allocations compliance/decisions.",2007-03-20
+08LG0015,Guichon Creek at the mouth,585,Active,50.14993,-120.87809,"
+This station was operated between 2020-09-25 and 2024-10-09 by the Ministry of Forests, Lands and Natural Resources (FLNRO) and the Ministry of Water, Land, and Natural Resource Stewardship (WLRS). In the fall of 2024, operations were transitioned to the Ministry of Environment. New (PHP) equipment (OTT-PLS-500) and satellite telemetry was installed on June 11, 2025.  The data from this site is used to inform Environmental Flow Needs (EFNs), dam management, and allocations decisions.",2021-04-14
+08MH0041,Little Campbell River (A Rocha) at 16 Ave,26,Active,49.031583,-122.687333,"Site is located upstream of the 16 Avenue bridge on the A Rocha property which is accessible via 192 Street.  Used for environmental flows, licensing decisions, and salmon studies.  Real-time telemetry via GOES satellite, OTT PLS500 pressure transducer with staff gauge used as reference gauge.",2019-02-07
+08NH0001,Five Mile Creek at WSC Station 08NJ168,1190,Active,49.51863,-117.21084,"Previously operated by FLNRORD from 2014-2023.  Provincial Hydrology Program began publishing available data in 2023, upgraded to real-time Provincial Hydrometric Network site in 2024.  Data used for long term ambient monitoring and regional and municipal water management.  Stage.Working dataset is the official reviewed record.  Stage.working_telemetry is the provisional real-time SCADA dataset that is used for general trends and operational planning.",1995-09-19
+08MH0059,Frosst Creek at Columbia Valley Road Bridge,80,Active,49.033402,-122.026666,Upstream of Columbia Valley Road bridge,2021-09-10
+08HA0045,Goldstream River at Goldstream Provincial Park,40,Active,48.461391,-123.552519,"Located in provincial government gauge enclosure on right bank near fish fence on old road in Goldstream Provincial Park.  Real-time water level and water temperature data from OTT-PLS500 pressure transducer buried in stream bed.  Data used for regional water management decisions, flood and drought response, hydrometric training, and fish habitat assessment.",2023-06-01
+08LE0006,Salmon River Above Bolean Creek at HW97,597,Active,50.489324,-119.600576,"
+Project site for the Provincial Hydrology Program.  Used by Provincial Ministry staff for drought management and understanding groundwater recharge.",2024-05-15
+08NE0001,Illecillewaet River at A.O. Wheeler Hut,1280,Active,51.262694,-117.4914639,Located in provincial government gauge enclosure on left bank upstream of A.O Wheeler Hut and 1885 Bridge.,2024-01-01
+08NJ0001,Gwillim Creek at Slocan West Rd,560,Active,49.75478,-117.48245,Located in provincial government gauge enclosure on left bank upstream of culvert on Little Slocan Road North/ Gravel Pit Road.,2025-07-30
+08MH0062,Gold Creek at Golden Ears Provincial Park,150,Active,49.331928,-122.458376,"Located in provincial government gauge enclosure on the right bank, downstream of the Golden Ears Parkway bridge in Golden Ears Provincial Park
+
+OTT PLS500 pressure transducer measuring water level referenced to assumed local datum.  Telemetry equipped logger and solar charged battery in gauge enclosure.  Data primarily used for long term ambient monitoring and flow forecasting.",2026-01-01
+08NA0002,Windermere Creek on Westroc Mine Road,1084,Active,50.494739,-115.912633,Located in provincial government gauge enclosure on left bank upstream of bridge on Westroc Mine Road.,2026-04-15
+08HB0044,Lost Shoe Creek at Pacific Rim Hwy,,Active,49.007063,-125.614352,Located in provincial government gauge enclosure on right bank downstream of pedestrian bridge on Highway 4 in Pacific Rim National Park Reserve,2026-05-27
+08MF0005,Yale Creek at the Mouth,65,Active,49.563762,-121.425396,"Located in provincial government gauge enclosure on the left bank, upstream of the TransCanada Highway/BC-1",2026-09-23
+08HD0004,Ralph River at the Mouth,,Active,49.630783,-125.523955,Located in provincial government gauge enclosure on left bank downstream of bridge on Western Mine Rd at Ralph River Campground in Strathcona Provincial Park,2026-10-07

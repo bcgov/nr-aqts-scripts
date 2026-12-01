@@ -1,0 +1,6 @@
+site,file_filt,active,ts_sets,index_col,dat_cols
+08HA0040,Cowichan_Rail,inactive,,,
+08HA0041,CVRD_Shawnigan_Lake,Active,Stage.Telemetry,Timestamp,Timestamp;Stage.Ott@CVRD_Shawnigan_Lake
+08HA0042,Cowichan_Clem_Clem,Active,Stage.Telemetry,Timestamp,Timestamp;Stage.Active@Cowichan_Clem_Clem
+08HA0043,Cowichan_Riverbottom,Active,Stage.Telemetry,Timestamp,Timestamp;Stage.OTT.Corrected@Cowichan_Riverbottom
+08HA0044,Cowichan_Quamichan,Active,Stage.Telemetry,Timestamp,Timestamp;Stage.Ott500_Geodetic@Cowichan_Quamichan

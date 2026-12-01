@@ -1,0 +1,8 @@
+site,file_filter,active,ts_sets,index_col,dat_cols
+08NM0055,Brant Ave,Active,Stage.Telemetry;Discharge.Telemetry,Timestamp,Timestamp;Stage.corrected@08NM0055;Discharge.Calculated@08NM0055
+08NM0056,Clement Ave,inactive,Discharge.Telemetry;Stage.Telemetry,Timestamp,Timestamp;Discharge.BrandtsCreekatClement@08NM715;Stage.Logger@08NM715
+08NM0057,Scotty Creek at Old Vernon,Active,Discharge.Telemetry;Stage.Telemetry,Timestamp,Timestamp;Discharge.ScottyCreekatOldVernonRd@08NM714;Stage.logger@08NM714
+08NM0058,Sutherland Bridge,Active,Discharge.Telemetry;Stage.Telemetry,Timestamp,Timestamp;Discharge.MillatSutherland@08NM0058;Stage.Logger@08NM0058
+08NM0059,Regional Park,Active,Discharge.Telemetry;Stage.Telemetry,Timestamp,Timestamp;Discharge.MillatRegionalPark@08NM0059;Stage.Logger@08NM0059
+08NM0060,Fenwick Road,Active,Discharge.Telemetry;Stage.Telemetry,Timestamp,Timestamp;Discharge.MillatFenwick@08NM0060;Stage.Logger@08NM0060
+08NM0064,Parkinson Recreation,Active,Discharge.Telemetry;Stage.Telemetry,Timestamp,Timestamp;Discharge.Calculated@Mill Creek at Parkinson Recreation Centre;Stage.real-time logger@Mill Creek at Parkinson Recreation Centre

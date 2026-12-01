@@ -1,0 +1,633 @@
+2025-01-08 13:58:24,723 - Rotating Log - INFO - /ftp/HPR/external/!publish/BCWS_DATA_MART/2025/2025-01-07.csv
+2025-01-08 13:58:24,770 - Rotating Log - ERROR - <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1076)>
+2025-01-08 13:58:24,774 - Rotating Log - ERROR - Traceback (most recent call last):
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\urllib\request.py", line 1319, in do_open
+    encode_chunked=req.has_header('Transfer-encoding'))
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\http\client.py", line 1252, in request
+    self._send_request(method, url, body, headers, encode_chunked)
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\http\client.py", line 1298, in _send_request
+    self.endheaders(body, encode_chunked=encode_chunked)
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\http\client.py", line 1247, in endheaders
+    self._send_output(message_body, encode_chunked=encode_chunked)
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\http\client.py", line 1026, in _send_output
+    self.send(msg)
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\http\client.py", line 966, in send
+    self.connect()
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\http\client.py", line 1422, in connect
+    server_hostname=server_hostname)
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\ssl.py", line 423, in wrap_socket
+    session=session
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\ssl.py", line 870, in _create
+    self.do_handshake()
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\ssl.py", line 1139, in do_handshake
+    self._sslobj.do_handshake()
+ssl.SSLCertVerificationError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1076)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "C:\Users\Public\Documents\Python_Scripts\ECCC\mcculloch_data.py", line 118, in <module>
+    df_temp_ta = pd.read_csv("https://www.for.gov.bc.ca" + link)
+  File "C:\Users\CRIDDEL\AppData\Roaming\Python\Python37\site-packages\pandas\util\_decorators.py", line 311, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\CRIDDEL\AppData\Roaming\Python\Python37\site-packages\pandas\io\parsers\readers.py", line 586, in read_csv
+    return _read(filepath_or_buffer, kwds)
+  File "C:\Users\CRIDDEL\AppData\Roaming\Python\Python37\site-packages\pandas\io\parsers\readers.py", line 482, in _read
+    parser = TextFileReader(filepath_or_buffer, **kwds)
+  File "C:\Users\CRIDDEL\AppData\Roaming\Python\Python37\site-packages\pandas\io\parsers\readers.py", line 811, in __init__
+    self._engine = self._make_engine(self.engine)
+  File "C:\Users\CRIDDEL\AppData\Roaming\Python\Python37\site-packages\pandas\io\parsers\readers.py", line 1040, in _make_engine
+    return mapping[engine](self.f, **self.options)  # type: ignore[call-arg]
+  File "C:\Users\CRIDDEL\AppData\Roaming\Python\Python37\site-packages\pandas\io\parsers\c_parser_wrapper.py", line 51, in __init__
+    self._open_handles(src, kwds)
+  File "C:\Users\CRIDDEL\AppData\Roaming\Python\Python37\site-packages\pandas\io\parsers\base_parser.py", line 229, in _open_handles
+    errors=kwds.get("encoding_errors", "strict"),
+  File "C:\Users\CRIDDEL\AppData\Roaming\Python\Python37\site-packages\pandas\io\common.py", line 614, in get_handle
+    storage_options=storage_options,
+  File "C:\Users\CRIDDEL\AppData\Roaming\Python\Python37\site-packages\pandas\io\common.py", line 312, in _get_filepath_or_buffer
+    with urlopen(req_info) as req:
+  File "C:\Users\CRIDDEL\AppData\Roaming\Python\Python37\site-packages\pandas\io\common.py", line 212, in urlopen
+    return urllib.request.urlopen(*args, **kwargs)
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\urllib\request.py", line 222, in urlopen
+    return opener.open(url, data, timeout)
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\urllib\request.py", line 525, in open
+    response = self._open(req, data)
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\urllib\request.py", line 543, in _open
+    '_open', req)
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\urllib\request.py", line 503, in _call_chain
+    result = func(*args)
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\urllib\request.py", line 1362, in https_open
+    context=self._context, check_hostname=self._check_hostname)
+  File "C:\Users\CRIDDEL\.conda\envs\criddel\lib\urllib\request.py", line 1321, in do_open
+    raise URLError(err)
+urllib.error.URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1076)>
+
+2025-01-08 14:00:53,117 - Rotating Log - ERROR - 400 Client Error: ArgumentException for url: https://bcmoe-prod.aquaticinformatics.net:443/AQUARIUS/Acquisition/v2/timeseries/2868b919415845569ae8aef966621bb5/append/
+2025-01-08 14:00:53,183 - Rotating Log - ERROR - Traceback (most recent call last):
+  File "C:\Users\Public\Documents\Python_Scripts\ECCC\mcculloch_data.py", line 139, in <module>
+    ta_req = session.acquisition.post("/timeseries/" + ta_id + "/append/", json=dict_ta)
+  File "C:\Users\Public\Documents\Python_Scripts\Functions\aq_api_client_admin.py", line 64, in post
+    return response_or_raise(r)
+  File "C:\Users\Public\Documents\Python_Scripts\Functions\aq_api_client_admin.py", line 36, in response_or_raise
+    resp.raise_for_status()
+  File "C:\Users\CRIDDEL\AppData\Roaming\Python\Python37\site-packages\requests\models.py", line 1021, in raise_for_status
+    raise HTTPError(http_error_msg, response=self)
+requests.exceptions.HTTPError: 400 Client Error: ArgumentException for url: https://bcmoe-prod.aquaticinformatics.net:443/AQUARIUS/Acquisition/v2/timeseries/2868b919415845569ae8aef966621bb5/append/
+
+2025-01-08 14:11:22,076 - Rotating Log - INFO - 1
+2025-01-08 14:12:29,616 - Rotating Log - INFO - 1
+2025-01-08 14:12:29,622 - Rotating Log - INFO - 1.5
+2025-01-08 14:13:27,343 - Rotating Log - INFO - 1
+2025-01-08 14:13:27,349 - Rotating Log - INFO - 2024-12-19
+2025-01-08 14:13:27,349 - Rotating Log - INFO - 0
+2025-01-08 14:13:27,863 - Rotating Log - INFO - 1
+2025-01-08 14:13:28,388 - Rotating Log - INFO - 2
+2025-01-08 14:13:28,903 - Rotating Log - INFO - 3
+2025-01-08 14:13:29,411 - Rotating Log - INFO - 4
+2025-01-08 14:13:29,926 - Rotating Log - INFO - 5
+2025-01-08 14:13:30,436 - Rotating Log - INFO - 6
+2025-01-08 14:13:31,000 - Rotating Log - INFO - 7
+2025-01-08 14:13:31,521 - Rotating Log - INFO - 8
+2025-01-08 14:13:32,052 - Rotating Log - INFO - 9
+2025-01-08 14:13:32,553 - Rotating Log - INFO - 10
+2025-01-08 14:13:33,078 - Rotating Log - INFO - 11
+2025-01-08 14:13:33,607 - Rotating Log - INFO - 12
+2025-01-08 14:13:34,136 - Rotating Log - INFO - 13
+2025-01-08 14:13:34,653 - Rotating Log - INFO - 14
+2025-01-08 14:13:35,171 - Rotating Log - INFO - 15
+2025-01-08 14:13:35,656 - Rotating Log - INFO - 16
+2025-01-08 14:13:36,182 - Rotating Log - INFO - 17
+2025-01-08 14:13:36,707 - Rotating Log - INFO - 18
+2025-01-08 14:13:37,240 - Rotating Log - INFO - 19
+2025-01-08 14:13:37,780 - Rotating Log - INFO - 20
+2025-01-08 14:13:38,327 - Rotating Log - INFO - 21
+2025-01-08 14:13:38,827 - Rotating Log - INFO - 22
+2025-01-08 14:13:39,354 - Rotating Log - INFO - 23
+2025-01-08 14:13:39,876 - Rotating Log - INFO - 2024-12-20
+2025-01-08 14:13:39,877 - Rotating Log - INFO - 0
+2025-01-08 14:13:40,396 - Rotating Log - INFO - 1
+2025-01-08 14:13:40,881 - Rotating Log - INFO - 2
+2025-01-08 14:13:41,373 - Rotating Log - INFO - 3
+2025-01-08 14:13:41,889 - Rotating Log - INFO - 4
+2025-01-08 14:13:42,412 - Rotating Log - INFO - 5
+2025-01-08 14:13:42,911 - Rotating Log - INFO - 6
+2025-01-08 14:13:43,435 - Rotating Log - INFO - 7
+2025-01-08 14:13:43,961 - Rotating Log - INFO - 8
+2025-01-08 14:13:44,498 - Rotating Log - INFO - 9
+2025-01-08 14:13:45,013 - Rotating Log - INFO - 10
+2025-01-08 14:13:45,516 - Rotating Log - INFO - 11
+2025-01-08 14:13:46,023 - Rotating Log - INFO - 12
+2025-01-08 14:13:46,537 - Rotating Log - INFO - 13
+2025-01-08 14:13:47,059 - Rotating Log - INFO - 14
+2025-01-08 14:13:47,614 - Rotating Log - INFO - 15
+2025-01-08 14:13:48,135 - Rotating Log - INFO - 16
+2025-01-08 14:13:48,631 - Rotating Log - INFO - 17
+2025-01-08 14:13:49,146 - Rotating Log - INFO - 18
+2025-01-08 14:13:49,664 - Rotating Log - INFO - 19
+2025-01-08 14:13:50,179 - Rotating Log - INFO - 20
+2025-01-08 14:13:50,690 - Rotating Log - INFO - 21
+2025-01-08 14:13:51,196 - Rotating Log - INFO - 22
+2025-01-08 14:13:51,723 - Rotating Log - INFO - 23
+2025-01-08 14:13:52,232 - Rotating Log - INFO - 2024-12-21
+2025-01-08 14:13:52,232 - Rotating Log - INFO - 0
+2025-01-08 14:13:52,733 - Rotating Log - INFO - 1
+2025-01-08 14:13:53,234 - Rotating Log - INFO - 2
+2025-01-08 14:13:53,743 - Rotating Log - INFO - 3
+2025-01-08 14:13:54,268 - Rotating Log - INFO - 4
+2025-01-08 14:13:54,779 - Rotating Log - INFO - 5
+2025-01-08 14:13:55,296 - Rotating Log - INFO - 6
+2025-01-08 14:13:55,798 - Rotating Log - INFO - 7
+2025-01-08 14:13:56,340 - Rotating Log - INFO - 8
+2025-01-08 14:13:56,851 - Rotating Log - INFO - 9
+2025-01-08 14:13:57,364 - Rotating Log - INFO - 10
+2025-01-08 14:13:57,890 - Rotating Log - INFO - 11
+2025-01-08 14:13:58,407 - Rotating Log - INFO - 12
+2025-01-08 14:13:58,924 - Rotating Log - INFO - 13
+2025-01-08 14:13:59,470 - Rotating Log - INFO - 14
+2025-01-08 14:14:00,001 - Rotating Log - INFO - 15
+2025-01-08 14:14:00,529 - Rotating Log - INFO - 16
+2025-01-08 14:14:01,059 - Rotating Log - INFO - 17
+2025-01-08 14:14:01,575 - Rotating Log - INFO - 18
+2025-01-08 14:14:02,079 - Rotating Log - INFO - 19
+2025-01-08 14:14:02,619 - Rotating Log - INFO - 20
+2025-01-08 14:14:03,137 - Rotating Log - INFO - 21
+2025-01-08 14:14:03,659 - Rotating Log - INFO - 22
+2025-01-08 14:14:04,189 - Rotating Log - INFO - 23
+2025-01-08 14:14:04,730 - Rotating Log - INFO - 2024-12-22
+2025-01-08 14:14:04,730 - Rotating Log - INFO - 0
+2025-01-08 14:14:05,236 - Rotating Log - INFO - 1
+2025-01-08 14:14:05,732 - Rotating Log - INFO - 2
+2025-01-08 14:14:06,261 - Rotating Log - INFO - 3
+2025-01-08 14:14:06,772 - Rotating Log - INFO - 4
+2025-01-08 14:14:07,269 - Rotating Log - INFO - 5
+2025-01-08 14:14:07,793 - Rotating Log - INFO - 6
+2025-01-08 14:14:08,316 - Rotating Log - INFO - 7
+2025-01-08 14:14:08,816 - Rotating Log - INFO - 8
+2025-01-08 14:14:09,343 - Rotating Log - INFO - 9
+2025-01-08 14:14:09,867 - Rotating Log - INFO - 10
+2025-01-08 14:14:10,381 - Rotating Log - INFO - 11
+2025-01-08 14:14:10,909 - Rotating Log - INFO - 12
+2025-01-08 14:14:11,433 - Rotating Log - INFO - 13
+2025-01-08 14:14:11,956 - Rotating Log - INFO - 14
+2025-01-08 14:14:12,483 - Rotating Log - INFO - 15
+2025-01-08 14:14:12,989 - Rotating Log - INFO - 16
+2025-01-08 14:14:13,503 - Rotating Log - INFO - 17
+2025-01-08 14:14:14,024 - Rotating Log - INFO - 18
+2025-01-08 14:14:14,553 - Rotating Log - INFO - 19
+2025-01-08 14:14:15,066 - Rotating Log - INFO - 20
+2025-01-08 14:14:15,588 - Rotating Log - INFO - 21
+2025-01-08 14:14:16,122 - Rotating Log - INFO - 22
+2025-01-08 14:14:16,627 - Rotating Log - INFO - 23
+2025-01-08 14:14:17,124 - Rotating Log - INFO - 2024-12-23
+2025-01-08 14:14:17,125 - Rotating Log - INFO - 0
+2025-01-08 14:14:17,639 - Rotating Log - INFO - 1
+2025-01-08 14:14:18,168 - Rotating Log - INFO - 2
+2025-01-08 14:14:18,693 - Rotating Log - INFO - 3
+2025-01-08 14:14:19,211 - Rotating Log - INFO - 4
+2025-01-08 14:14:19,716 - Rotating Log - INFO - 5
+2025-01-08 14:14:20,222 - Rotating Log - INFO - 6
+2025-01-08 14:14:20,728 - Rotating Log - INFO - 7
+2025-01-08 14:14:21,249 - Rotating Log - INFO - 8
+2025-01-08 14:14:21,767 - Rotating Log - INFO - 9
+2025-01-08 14:14:22,264 - Rotating Log - INFO - 10
+2025-01-08 14:14:22,755 - Rotating Log - INFO - 11
+2025-01-08 14:14:23,255 - Rotating Log - INFO - 12
+2025-01-08 14:14:23,782 - Rotating Log - INFO - 13
+2025-01-08 14:14:24,308 - Rotating Log - INFO - 14
+2025-01-08 14:14:24,826 - Rotating Log - INFO - 15
+2025-01-08 14:14:25,319 - Rotating Log - INFO - 16
+2025-01-08 14:14:25,806 - Rotating Log - INFO - 17
+2025-01-08 14:14:26,333 - Rotating Log - INFO - 18
+2025-01-08 14:14:26,903 - Rotating Log - INFO - 19
+2025-01-08 14:14:27,430 - Rotating Log - INFO - 20
+2025-01-08 14:14:27,945 - Rotating Log - INFO - 21
+2025-01-08 14:14:28,450 - Rotating Log - INFO - 22
+2025-01-08 14:14:28,970 - Rotating Log - INFO - 23
+2025-01-08 14:14:29,489 - Rotating Log - INFO - 2024-12-24
+2025-01-08 14:14:29,489 - Rotating Log - INFO - 0
+2025-01-08 14:14:30,006 - Rotating Log - INFO - 1
+2025-01-08 14:14:30,520 - Rotating Log - INFO - 2
+2025-01-08 14:14:31,034 - Rotating Log - INFO - 3
+2025-01-08 14:14:31,562 - Rotating Log - INFO - 4
+2025-01-08 14:14:32,090 - Rotating Log - INFO - 5
+2025-01-08 14:14:32,605 - Rotating Log - INFO - 6
+2025-01-08 14:14:33,128 - Rotating Log - INFO - 7
+2025-01-08 14:14:33,657 - Rotating Log - INFO - 8
+2025-01-08 14:14:34,182 - Rotating Log - INFO - 9
+2025-01-08 14:14:34,714 - Rotating Log - INFO - 10
+2025-01-08 14:14:35,241 - Rotating Log - INFO - 11
+2025-01-08 14:14:35,739 - Rotating Log - INFO - 12
+2025-01-08 14:14:36,261 - Rotating Log - INFO - 13
+2025-01-08 14:14:36,786 - Rotating Log - INFO - 14
+2025-01-08 14:14:37,300 - Rotating Log - INFO - 15
+2025-01-08 14:14:37,816 - Rotating Log - INFO - 16
+2025-01-08 14:14:38,354 - Rotating Log - INFO - 17
+2025-01-08 14:14:38,914 - Rotating Log - INFO - 18
+2025-01-08 14:14:39,441 - Rotating Log - INFO - 19
+2025-01-08 14:14:39,953 - Rotating Log - INFO - 20
+2025-01-08 14:14:40,475 - Rotating Log - INFO - 21
+2025-01-08 14:14:40,996 - Rotating Log - INFO - 22
+2025-01-08 14:14:41,522 - Rotating Log - INFO - 23
+2025-01-08 14:14:42,046 - Rotating Log - INFO - 2024-12-25
+2025-01-08 14:14:42,047 - Rotating Log - INFO - 0
+2025-01-08 14:14:42,564 - Rotating Log - INFO - 1
+2025-01-08 14:14:43,061 - Rotating Log - INFO - 2
+2025-01-08 14:14:43,580 - Rotating Log - INFO - 3
+2025-01-08 14:14:44,119 - Rotating Log - INFO - 4
+2025-01-08 14:14:44,635 - Rotating Log - INFO - 5
+2025-01-08 14:14:45,135 - Rotating Log - INFO - 6
+2025-01-08 14:14:45,668 - Rotating Log - INFO - 7
+2025-01-08 14:14:46,179 - Rotating Log - INFO - 8
+2025-01-08 14:14:46,691 - Rotating Log - INFO - 9
+2025-01-08 14:14:47,182 - Rotating Log - INFO - 10
+2025-01-08 14:14:47,691 - Rotating Log - INFO - 11
+2025-01-08 14:14:48,226 - Rotating Log - INFO - 12
+2025-01-08 14:14:48,754 - Rotating Log - INFO - 13
+2025-01-08 14:14:49,275 - Rotating Log - INFO - 14
+2025-01-08 14:14:49,811 - Rotating Log - INFO - 15
+2025-01-08 14:14:50,329 - Rotating Log - INFO - 16
+2025-01-08 14:14:50,841 - Rotating Log - INFO - 17
+2025-01-08 14:14:51,372 - Rotating Log - INFO - 18
+2025-01-08 14:14:51,889 - Rotating Log - INFO - 19
+2025-01-08 14:14:52,400 - Rotating Log - INFO - 20
+2025-01-08 14:14:52,917 - Rotating Log - INFO - 21
+2025-01-08 14:14:53,417 - Rotating Log - INFO - 22
+2025-01-08 14:14:53,963 - Rotating Log - INFO - 23
+2025-01-08 14:14:54,471 - Rotating Log - INFO - 2024-12-26
+2025-01-08 14:14:54,472 - Rotating Log - INFO - 0
+2025-01-08 14:14:55,006 - Rotating Log - INFO - 1
+2025-01-08 14:14:55,528 - Rotating Log - INFO - 2
+2025-01-08 14:14:56,068 - Rotating Log - INFO - 3
+2025-01-08 14:14:56,587 - Rotating Log - INFO - 4
+2025-01-08 14:14:57,092 - Rotating Log - INFO - 5
+2025-01-08 14:14:57,621 - Rotating Log - INFO - 6
+2025-01-08 14:14:58,584 - Rotating Log - INFO - 7
+2025-01-08 14:14:59,527 - Rotating Log - INFO - 8
+2025-01-08 14:15:00,043 - Rotating Log - INFO - 9
+2025-01-08 14:15:00,557 - Rotating Log - INFO - 10
+2025-01-08 14:15:01,100 - Rotating Log - INFO - 11
+2025-01-08 14:15:01,630 - Rotating Log - INFO - 12
+2025-01-08 14:15:04,920 - Rotating Log - INFO - 13
+2025-01-08 14:15:06,209 - Rotating Log - INFO - 14
+2025-01-08 14:15:06,740 - Rotating Log - INFO - 15
+2025-01-08 14:15:07,256 - Rotating Log - INFO - 16
+2025-01-08 14:15:07,782 - Rotating Log - INFO - 17
+2025-01-08 14:15:08,299 - Rotating Log - INFO - 18
+2025-01-08 14:15:08,827 - Rotating Log - INFO - 19
+2025-01-08 14:15:09,355 - Rotating Log - INFO - 20
+2025-01-08 14:15:09,887 - Rotating Log - INFO - 21
+2025-01-08 14:15:10,404 - Rotating Log - INFO - 22
+2025-01-08 14:15:10,903 - Rotating Log - INFO - 23
+2025-01-08 14:15:11,416 - Rotating Log - INFO - 2024-12-27
+2025-01-08 14:15:11,417 - Rotating Log - INFO - 0
+2025-01-08 14:15:11,932 - Rotating Log - INFO - 1
+2025-01-08 14:15:12,451 - Rotating Log - INFO - 2
+2025-01-08 14:15:12,973 - Rotating Log - INFO - 3
+2025-01-08 14:15:13,487 - Rotating Log - INFO - 4
+2025-01-08 14:15:14,019 - Rotating Log - INFO - 5
+2025-01-08 14:15:14,532 - Rotating Log - INFO - 6
+2025-01-08 14:15:15,055 - Rotating Log - INFO - 7
+2025-01-08 14:15:15,583 - Rotating Log - INFO - 8
+2025-01-08 14:15:16,094 - Rotating Log - INFO - 9
+2025-01-08 14:15:16,614 - Rotating Log - INFO - 10
+2025-01-08 14:15:17,140 - Rotating Log - INFO - 11
+2025-01-08 14:15:17,664 - Rotating Log - INFO - 12
+2025-01-08 14:15:18,168 - Rotating Log - INFO - 13
+2025-01-08 14:15:18,704 - Rotating Log - INFO - 14
+2025-01-08 14:15:19,232 - Rotating Log - INFO - 15
+2025-01-08 14:15:19,751 - Rotating Log - INFO - 16
+2025-01-08 14:15:20,286 - Rotating Log - INFO - 17
+2025-01-08 14:15:20,819 - Rotating Log - INFO - 18
+2025-01-08 14:15:21,344 - Rotating Log - INFO - 19
+2025-01-08 14:15:21,886 - Rotating Log - INFO - 20
+2025-01-08 14:15:22,413 - Rotating Log - INFO - 21
+2025-01-08 14:15:22,941 - Rotating Log - INFO - 22
+2025-01-08 14:15:23,477 - Rotating Log - INFO - 23
+2025-01-08 14:15:24,001 - Rotating Log - INFO - 2024-12-28
+2025-01-08 14:15:24,002 - Rotating Log - INFO - 0
+2025-01-08 14:15:24,513 - Rotating Log - INFO - 1
+2025-01-08 14:15:25,047 - Rotating Log - INFO - 2
+2025-01-08 14:15:25,572 - Rotating Log - INFO - 3
+2025-01-08 14:15:26,101 - Rotating Log - INFO - 4
+2025-01-08 14:15:26,632 - Rotating Log - INFO - 5
+2025-01-08 14:15:27,153 - Rotating Log - INFO - 6
+2025-01-08 14:15:27,669 - Rotating Log - INFO - 7
+2025-01-08 14:15:28,189 - Rotating Log - INFO - 8
+2025-01-08 14:15:28,704 - Rotating Log - INFO - 9
+2025-01-08 14:15:29,225 - Rotating Log - INFO - 10
+2025-01-08 14:15:29,741 - Rotating Log - INFO - 11
+2025-01-08 14:15:30,266 - Rotating Log - INFO - 12
+2025-01-08 14:15:30,774 - Rotating Log - INFO - 13
+2025-01-08 14:15:31,293 - Rotating Log - INFO - 14
+2025-01-08 14:15:31,815 - Rotating Log - INFO - 15
+2025-01-08 14:15:32,314 - Rotating Log - INFO - 16
+2025-01-08 14:15:32,830 - Rotating Log - INFO - 17
+2025-01-08 14:15:33,357 - Rotating Log - INFO - 18
+2025-01-08 14:15:33,887 - Rotating Log - INFO - 19
+2025-01-08 14:15:34,451 - Rotating Log - INFO - 20
+2025-01-08 14:15:34,971 - Rotating Log - INFO - 21
+2025-01-08 14:15:35,487 - Rotating Log - INFO - 22
+2025-01-08 14:15:36,005 - Rotating Log - INFO - 23
+2025-01-08 14:15:36,528 - Rotating Log - INFO - 2024-12-29
+2025-01-08 14:15:36,528 - Rotating Log - INFO - 0
+2025-01-08 14:15:37,052 - Rotating Log - INFO - 1
+2025-01-08 14:15:37,571 - Rotating Log - INFO - 2
+2025-01-08 14:15:38,107 - Rotating Log - INFO - 3
+2025-01-08 14:15:38,638 - Rotating Log - INFO - 4
+2025-01-08 14:15:39,157 - Rotating Log - INFO - 5
+2025-01-08 14:15:39,665 - Rotating Log - INFO - 6
+2025-01-08 14:15:40,201 - Rotating Log - INFO - 7
+2025-01-08 14:15:40,744 - Rotating Log - INFO - 8
+2025-01-08 14:15:41,247 - Rotating Log - INFO - 9
+2025-01-08 14:15:41,758 - Rotating Log - INFO - 10
+2025-01-08 14:15:42,255 - Rotating Log - INFO - 11
+2025-01-08 14:15:42,790 - Rotating Log - INFO - 12
+2025-01-08 14:15:43,292 - Rotating Log - INFO - 13
+2025-01-08 14:15:43,769 - Rotating Log - INFO - 14
+2025-01-08 14:15:44,309 - Rotating Log - INFO - 15
+2025-01-08 14:15:44,886 - Rotating Log - INFO - 16
+2025-01-08 14:15:45,408 - Rotating Log - INFO - 17
+2025-01-08 14:15:45,929 - Rotating Log - INFO - 18
+2025-01-08 14:15:46,462 - Rotating Log - INFO - 19
+2025-01-08 14:15:46,983 - Rotating Log - INFO - 20
+2025-01-08 14:15:47,501 - Rotating Log - INFO - 21
+2025-01-08 14:15:48,020 - Rotating Log - INFO - 22
+2025-01-08 14:15:48,535 - Rotating Log - INFO - 23
+2025-01-08 14:15:49,067 - Rotating Log - INFO - 2024-12-30
+2025-01-08 14:15:49,068 - Rotating Log - INFO - 0
+2025-01-08 14:15:49,612 - Rotating Log - INFO - 1
+2025-01-08 14:15:50,139 - Rotating Log - INFO - 2
+2025-01-08 14:15:50,638 - Rotating Log - INFO - 3
+2025-01-08 14:15:51,134 - Rotating Log - INFO - 4
+2025-01-08 14:15:51,662 - Rotating Log - INFO - 5
+2025-01-08 14:15:52,225 - Rotating Log - INFO - 6
+2025-01-08 14:15:52,743 - Rotating Log - INFO - 7
+2025-01-08 14:15:53,259 - Rotating Log - INFO - 8
+2025-01-08 14:15:53,767 - Rotating Log - INFO - 9
+2025-01-08 14:15:54,291 - Rotating Log - INFO - 10
+2025-01-08 14:15:54,828 - Rotating Log - INFO - 11
+2025-01-08 14:15:55,356 - Rotating Log - INFO - 12
+2025-01-08 14:15:55,851 - Rotating Log - INFO - 13
+2025-01-08 14:15:56,361 - Rotating Log - INFO - 14
+2025-01-08 14:15:56,873 - Rotating Log - INFO - 15
+2025-01-08 14:15:57,405 - Rotating Log - INFO - 16
+2025-01-08 14:15:57,923 - Rotating Log - INFO - 17
+2025-01-08 14:15:58,494 - Rotating Log - INFO - 18
+2025-01-08 14:15:59,025 - Rotating Log - INFO - 19
+2025-01-08 14:15:59,536 - Rotating Log - INFO - 20
+2025-01-08 14:16:00,075 - Rotating Log - INFO - 21
+2025-01-08 14:16:00,585 - Rotating Log - INFO - 22
+2025-01-08 14:16:01,102 - Rotating Log - INFO - 23
+2025-01-08 14:16:01,642 - Rotating Log - INFO - 2024-12-31
+2025-01-08 14:16:01,642 - Rotating Log - INFO - 0
+2025-01-08 14:16:02,180 - Rotating Log - INFO - 1
+2025-01-08 14:16:02,708 - Rotating Log - INFO - 2
+2025-01-08 14:16:03,225 - Rotating Log - INFO - 3
+2025-01-08 14:16:03,761 - Rotating Log - INFO - 4
+2025-01-08 14:16:04,283 - Rotating Log - INFO - 5
+2025-01-08 14:16:04,808 - Rotating Log - INFO - 6
+2025-01-08 14:16:05,309 - Rotating Log - INFO - 7
+2025-01-08 14:16:05,826 - Rotating Log - INFO - 8
+2025-01-08 14:16:06,356 - Rotating Log - INFO - 9
+2025-01-08 14:16:06,887 - Rotating Log - INFO - 10
+2025-01-08 14:16:07,408 - Rotating Log - INFO - 11
+2025-01-08 14:16:07,923 - Rotating Log - INFO - 12
+2025-01-08 14:16:08,445 - Rotating Log - INFO - 13
+2025-01-08 14:16:08,986 - Rotating Log - INFO - 14
+2025-01-08 14:16:09,524 - Rotating Log - INFO - 15
+2025-01-08 14:16:10,056 - Rotating Log - INFO - 16
+2025-01-08 14:16:10,596 - Rotating Log - INFO - 17
+2025-01-08 14:16:11,128 - Rotating Log - INFO - 18
+2025-01-08 14:16:11,649 - Rotating Log - INFO - 19
+2025-01-08 14:16:12,175 - Rotating Log - INFO - 20
+2025-01-08 14:16:12,708 - Rotating Log - INFO - 21
+2025-01-08 14:16:13,251 - Rotating Log - INFO - 22
+2025-01-08 14:16:13,789 - Rotating Log - INFO - 23
+2025-01-08 14:16:14,337 - Rotating Log - INFO - 2025-01-01
+2025-01-08 14:16:14,338 - Rotating Log - INFO - 0
+2025-01-08 14:16:14,881 - Rotating Log - INFO - 1
+2025-01-08 14:16:15,406 - Rotating Log - INFO - 2
+2025-01-08 14:16:15,944 - Rotating Log - INFO - 3
+2025-01-08 14:16:16,472 - Rotating Log - INFO - 4
+2025-01-08 14:16:17,008 - Rotating Log - INFO - 5
+2025-01-08 14:16:17,515 - Rotating Log - INFO - 6
+2025-01-08 14:16:18,043 - Rotating Log - INFO - 7
+2025-01-08 14:16:18,585 - Rotating Log - INFO - 8
+2025-01-08 14:16:19,118 - Rotating Log - INFO - 9
+2025-01-08 14:16:19,644 - Rotating Log - INFO - 10
+2025-01-08 14:16:20,190 - Rotating Log - INFO - 11
+2025-01-08 14:16:20,721 - Rotating Log - INFO - 12
+2025-01-08 14:16:21,252 - Rotating Log - INFO - 13
+2025-01-08 14:16:21,785 - Rotating Log - INFO - 14
+2025-01-08 14:16:22,304 - Rotating Log - INFO - 15
+2025-01-08 14:16:22,838 - Rotating Log - INFO - 16
+2025-01-08 14:16:23,377 - Rotating Log - INFO - 17
+2025-01-08 14:16:23,921 - Rotating Log - INFO - 18
+2025-01-08 14:16:24,443 - Rotating Log - INFO - 19
+2025-01-08 14:16:24,980 - Rotating Log - INFO - 20
+2025-01-08 14:16:25,500 - Rotating Log - INFO - 21
+2025-01-08 14:16:26,036 - Rotating Log - INFO - 22
+2025-01-08 14:16:26,551 - Rotating Log - INFO - 23
+2025-01-08 14:16:27,095 - Rotating Log - INFO - 2025-01-02
+2025-01-08 14:16:27,095 - Rotating Log - INFO - 0
+2025-01-08 14:16:27,619 - Rotating Log - INFO - 1
+2025-01-08 14:16:28,136 - Rotating Log - INFO - 2
+2025-01-08 14:16:28,660 - Rotating Log - INFO - 3
+2025-01-08 14:16:29,161 - Rotating Log - INFO - 4
+2025-01-08 14:16:29,699 - Rotating Log - INFO - 5
+2025-01-08 14:16:30,227 - Rotating Log - INFO - 6
+2025-01-08 14:16:30,760 - Rotating Log - INFO - 7
+2025-01-08 14:16:31,251 - Rotating Log - INFO - 8
+2025-01-08 14:16:31,758 - Rotating Log - INFO - 9
+2025-01-08 14:16:32,274 - Rotating Log - INFO - 10
+2025-01-08 14:16:32,829 - Rotating Log - INFO - 11
+2025-01-08 14:16:33,361 - Rotating Log - INFO - 12
+2025-01-08 14:16:33,883 - Rotating Log - INFO - 13
+2025-01-08 14:16:34,418 - Rotating Log - INFO - 14
+2025-01-08 14:16:34,927 - Rotating Log - INFO - 15
+2025-01-08 14:16:35,454 - Rotating Log - INFO - 16
+2025-01-08 14:16:35,960 - Rotating Log - INFO - 17
+2025-01-08 14:16:36,491 - Rotating Log - INFO - 18
+2025-01-08 14:16:37,024 - Rotating Log - INFO - 19
+2025-01-08 14:16:37,553 - Rotating Log - INFO - 20
+2025-01-08 14:16:38,084 - Rotating Log - INFO - 21
+2025-01-08 14:16:38,602 - Rotating Log - INFO - 22
+2025-01-08 14:16:39,153 - Rotating Log - INFO - 23
+2025-01-08 14:16:39,672 - Rotating Log - INFO - 2025-01-03
+2025-01-08 14:16:39,673 - Rotating Log - INFO - 0
+2025-01-08 14:16:40,186 - Rotating Log - INFO - 1
+2025-01-08 14:16:40,735 - Rotating Log - INFO - 2
+2025-01-08 14:16:41,279 - Rotating Log - INFO - 3
+2025-01-08 14:16:41,812 - Rotating Log - INFO - 4
+2025-01-08 14:16:42,328 - Rotating Log - INFO - 5
+2025-01-08 14:16:42,852 - Rotating Log - INFO - 6
+2025-01-08 14:16:43,395 - Rotating Log - INFO - 7
+2025-01-08 14:16:43,907 - Rotating Log - INFO - 8
+2025-01-08 14:16:44,451 - Rotating Log - INFO - 9
+2025-01-08 14:16:44,961 - Rotating Log - INFO - 10
+2025-01-08 14:16:45,574 - Rotating Log - INFO - 11
+2025-01-08 14:16:46,107 - Rotating Log - INFO - 12
+2025-01-08 14:16:46,648 - Rotating Log - INFO - 13
+2025-01-08 14:16:47,183 - Rotating Log - INFO - 14
+2025-01-08 14:16:47,708 - Rotating Log - INFO - 15
+2025-01-08 14:16:48,237 - Rotating Log - INFO - 16
+2025-01-08 14:16:48,776 - Rotating Log - INFO - 17
+2025-01-08 14:16:49,308 - Rotating Log - INFO - 18
+2025-01-08 14:16:49,840 - Rotating Log - INFO - 19
+2025-01-08 14:16:50,362 - Rotating Log - INFO - 20
+2025-01-08 14:16:50,889 - Rotating Log - INFO - 21
+2025-01-08 14:16:51,413 - Rotating Log - INFO - 22
+2025-01-08 14:16:51,945 - Rotating Log - INFO - 23
+2025-01-08 14:16:52,472 - Rotating Log - INFO - 2025-01-04
+2025-01-08 14:16:52,472 - Rotating Log - INFO - 0
+2025-01-08 14:16:53,012 - Rotating Log - INFO - 1
+2025-01-08 14:16:53,552 - Rotating Log - INFO - 2
+2025-01-08 14:16:54,079 - Rotating Log - INFO - 3
+2025-01-08 14:16:54,612 - Rotating Log - INFO - 4
+2025-01-08 14:16:55,124 - Rotating Log - INFO - 5
+2025-01-08 14:16:55,634 - Rotating Log - INFO - 6
+2025-01-08 14:16:56,162 - Rotating Log - INFO - 7
+2025-01-08 14:16:56,658 - Rotating Log - INFO - 8
+2025-01-08 14:16:57,516 - Rotating Log - INFO - 9
+2025-01-08 14:16:58,341 - Rotating Log - INFO - 10
+2025-01-08 14:16:58,849 - Rotating Log - INFO - 11
+2025-01-08 14:16:59,734 - Rotating Log - INFO - 12
+2025-01-08 14:17:00,259 - Rotating Log - INFO - 13
+2025-01-08 14:17:00,796 - Rotating Log - INFO - 14
+2025-01-08 14:17:01,326 - Rotating Log - INFO - 15
+2025-01-08 14:17:01,858 - Rotating Log - INFO - 16
+2025-01-08 14:17:02,391 - Rotating Log - INFO - 17
+2025-01-08 14:17:02,909 - Rotating Log - INFO - 18
+2025-01-08 14:17:03,422 - Rotating Log - INFO - 19
+2025-01-08 14:17:03,953 - Rotating Log - INFO - 20
+2025-01-08 14:17:04,490 - Rotating Log - INFO - 21
+2025-01-08 14:17:05,019 - Rotating Log - INFO - 22
+2025-01-08 14:17:05,526 - Rotating Log - INFO - 23
+2025-01-08 14:17:06,055 - Rotating Log - INFO - 2025-01-05
+2025-01-08 14:17:06,055 - Rotating Log - INFO - 0
+2025-01-08 14:17:06,588 - Rotating Log - INFO - 1
+2025-01-08 14:17:07,101 - Rotating Log - INFO - 2
+2025-01-08 14:17:07,618 - Rotating Log - INFO - 3
+2025-01-08 14:17:08,152 - Rotating Log - INFO - 4
+2025-01-08 14:17:08,692 - Rotating Log - INFO - 5
+2025-01-08 14:17:09,219 - Rotating Log - INFO - 6
+2025-01-08 14:17:09,750 - Rotating Log - INFO - 7
+2025-01-08 14:17:10,260 - Rotating Log - INFO - 8
+2025-01-08 14:17:10,786 - Rotating Log - INFO - 9
+2025-01-08 14:17:11,320 - Rotating Log - INFO - 10
+2025-01-08 14:17:11,836 - Rotating Log - INFO - 11
+2025-01-08 14:17:12,366 - Rotating Log - INFO - 12
+2025-01-08 14:17:12,896 - Rotating Log - INFO - 13
+2025-01-08 14:17:13,424 - Rotating Log - INFO - 14
+2025-01-08 14:17:13,952 - Rotating Log - INFO - 15
+2025-01-08 14:17:14,497 - Rotating Log - INFO - 16
+2025-01-08 14:17:15,038 - Rotating Log - INFO - 17
+2025-01-08 14:17:15,573 - Rotating Log - INFO - 18
+2025-01-08 14:17:16,118 - Rotating Log - INFO - 19
+2025-01-08 14:17:16,662 - Rotating Log - INFO - 20
+2025-01-08 14:17:17,195 - Rotating Log - INFO - 21
+2025-01-08 14:17:17,729 - Rotating Log - INFO - 22
+2025-01-08 14:17:18,275 - Rotating Log - INFO - 23
+2025-01-08 14:17:18,826 - Rotating Log - INFO - 2025-01-06
+2025-01-08 14:17:18,826 - Rotating Log - INFO - 0
+2025-01-08 14:17:19,358 - Rotating Log - INFO - 1
+2025-01-08 14:17:19,867 - Rotating Log - INFO - 2
+2025-01-08 14:17:20,403 - Rotating Log - INFO - 3
+2025-01-08 14:17:20,942 - Rotating Log - INFO - 4
+2025-01-08 14:17:21,476 - Rotating Log - INFO - 5
+2025-01-08 14:17:21,990 - Rotating Log - INFO - 6
+2025-01-08 14:17:22,533 - Rotating Log - INFO - 7
+2025-01-08 14:17:23,061 - Rotating Log - INFO - 8
+2025-01-08 14:17:23,564 - Rotating Log - INFO - 9
+2025-01-08 14:17:24,100 - Rotating Log - INFO - 10
+2025-01-08 14:17:24,636 - Rotating Log - INFO - 11
+2025-01-08 14:17:25,158 - Rotating Log - INFO - 12
+2025-01-08 14:17:25,666 - Rotating Log - INFO - 13
+2025-01-08 14:17:26,211 - Rotating Log - INFO - 14
+2025-01-08 14:17:26,743 - Rotating Log - INFO - 15
+2025-01-08 14:17:27,274 - Rotating Log - INFO - 16
+2025-01-08 14:17:27,800 - Rotating Log - INFO - 17
+2025-01-08 14:17:28,331 - Rotating Log - INFO - 18
+2025-01-08 14:17:28,865 - Rotating Log - INFO - 19
+2025-01-08 14:17:29,403 - Rotating Log - INFO - 20
+2025-01-08 14:17:29,920 - Rotating Log - INFO - 21
+2025-01-08 14:17:30,453 - Rotating Log - INFO - 22
+2025-01-08 14:17:30,981 - Rotating Log - INFO - 23
+2025-01-08 14:17:31,483 - Rotating Log - INFO - 2025-01-07
+2025-01-08 14:17:31,483 - Rotating Log - INFO - 0
+2025-01-08 14:17:31,966 - Rotating Log - INFO - 1
+2025-01-08 14:17:32,488 - Rotating Log - INFO - 2
+2025-01-08 14:17:32,999 - Rotating Log - INFO - 3
+2025-01-08 14:17:33,504 - Rotating Log - INFO - 4
+2025-01-08 14:17:34,018 - Rotating Log - INFO - 5
+2025-01-08 14:17:34,542 - Rotating Log - INFO - 6
+2025-01-08 14:17:35,058 - Rotating Log - INFO - 7
+2025-01-08 14:17:35,569 - Rotating Log - INFO - 8
+2025-01-08 14:17:36,098 - Rotating Log - INFO - 9
+2025-01-08 14:17:36,581 - Rotating Log - INFO - 10
+2025-01-08 14:17:37,069 - Rotating Log - INFO - 11
+2025-01-08 14:17:37,567 - Rotating Log - INFO - 12
+2025-01-08 14:17:38,095 - Rotating Log - INFO - 13
+2025-01-08 14:17:38,618 - Rotating Log - INFO - 14
+2025-01-08 14:17:39,116 - Rotating Log - INFO - 15
+2025-01-08 14:17:39,644 - Rotating Log - INFO - 16
+2025-01-08 14:17:40,182 - Rotating Log - INFO - 17
+2025-01-08 14:17:40,716 - Rotating Log - INFO - 18
+2025-01-08 14:17:41,242 - Rotating Log - INFO - 19
+2025-01-08 14:17:41,769 - Rotating Log - INFO - 20
+2025-01-08 14:17:42,319 - Rotating Log - INFO - 21
+2025-01-08 14:17:42,840 - Rotating Log - INFO - 22
+2025-01-08 14:17:43,340 - Rotating Log - INFO - 23
+2025-01-08 14:17:43,833 - Rotating Log - INFO - 2025-01-08
+2025-01-08 14:17:43,834 - Rotating Log - INFO - 0
+2025-01-08 14:17:44,410 - Rotating Log - INFO - 1
+2025-01-08 14:17:44,924 - Rotating Log - INFO - 2
+2025-01-08 14:17:45,456 - Rotating Log - INFO - 3
+2025-01-08 14:17:45,992 - Rotating Log - INFO - 4
+2025-01-08 14:17:46,527 - Rotating Log - INFO - 5
+2025-01-08 14:17:47,061 - Rotating Log - INFO - 6
+2025-01-08 14:17:47,590 - Rotating Log - INFO - 7
+2025-01-08 14:17:48,123 - Rotating Log - INFO - 8
+2025-01-08 14:17:48,641 - Rotating Log - INFO - 9
+2025-01-08 14:17:49,164 - Rotating Log - INFO - 10
+2025-01-08 14:17:49,666 - Rotating Log - INFO - 11
+2025-01-08 14:17:50,196 - Rotating Log - INFO - 12
+2025-01-08 14:17:50,708 - Rotating Log - INFO - 13
+2025-01-08 14:17:51,207 - Rotating Log - INFO - 14
+2025-01-08 14:17:51,715 - Rotating Log - INFO - 15
+2025-01-08 14:17:52,248 - Rotating Log - INFO - 16
+2025-01-08 14:17:52,777 - Rotating Log - INFO - 17
+2025-01-08 14:17:53,305 - Rotating Log - INFO - 18
+2025-01-08 14:17:53,847 - Rotating Log - INFO - 19
+2025-01-08 14:17:54,366 - Rotating Log - INFO - 20
+2025-01-08 14:17:54,890 - Rotating Log - INFO - 21
+2025-01-08 14:17:55,425 - Rotating Log - INFO - 22
+2025-01-08 14:17:55,949 - Rotating Log - INFO - 23
+2025-01-08 14:17:56,465 - Rotating Log - INFO - 2025-01-09
+2025-01-08 14:17:56,465 - Rotating Log - INFO - 0
+2025-01-08 14:17:56,976 - Rotating Log - INFO - 1
+2025-01-08 14:17:57,495 - Rotating Log - INFO - 2
+2025-01-08 14:17:58,022 - Rotating Log - INFO - 3
+2025-01-08 14:17:58,538 - Rotating Log - INFO - 4
+2025-01-08 14:17:59,049 - Rotating Log - INFO - 5
+2025-01-08 14:17:59,571 - Rotating Log - INFO - 6
+2025-01-08 14:18:00,106 - Rotating Log - INFO - 7
+2025-01-08 14:18:00,633 - Rotating Log - INFO - 8
+2025-01-08 14:18:01,160 - Rotating Log - INFO - 9
+2025-01-08 14:18:01,686 - Rotating Log - INFO - 10
+2025-01-08 14:18:02,215 - Rotating Log - INFO - 11
+2025-01-08 14:18:02,737 - Rotating Log - INFO - 12
+2025-01-08 14:18:03,269 - Rotating Log - INFO - 13
+2025-01-08 14:18:03,774 - Rotating Log - INFO - 14
+2025-01-08 14:18:04,296 - Rotating Log - INFO - 15
+2025-01-08 14:18:04,816 - Rotating Log - INFO - 16
+2025-01-08 14:18:05,342 - Rotating Log - INFO - 17
+2025-01-08 14:18:05,875 - Rotating Log - INFO - 18
+2025-01-08 14:18:06,416 - Rotating Log - INFO - 19
+2025-01-08 14:18:06,927 - Rotating Log - INFO - 20
+2025-01-08 14:18:07,443 - Rotating Log - INFO - 21
+2025-01-08 14:18:07,954 - Rotating Log - INFO - 22
+2025-01-08 14:18:08,473 - Rotating Log - INFO - 23
+2025-01-08 14:18:08,958 - Rotating Log - INFO - 1.75
+2025-01-08 14:18:08,963 - Rotating Log - INFO - 2
+2025-01-08 14:18:08,964 - Rotating Log - INFO - 3

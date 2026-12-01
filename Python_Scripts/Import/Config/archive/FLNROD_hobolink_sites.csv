@@ -1,0 +1,4 @@
+site,fileFilter,active,datasets,indexCol,columnIndex,header,tzinfo
+08LG0006,Clapperton,Active,TA.Telemetry;TW.Telemetry;HG.Telemetry,0,1;2;3;4,,UTC
+08LC0001,Duteau,Active,TW.Telemetry;HG.Telemetry,0,1;2;3,,UTC
+08NM0044,Swan_Lake,Active,HG.Telemetry;TW.Telemetry,0,1;2;3,,Etc/GMT+8
