@@ -1,0 +1,33 @@
+site,file_filter,active,ts_sets,index_col,dat_cols
+08NM0002,Equesis Creek near the Mouth,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Equesis Creek near the mouth@08NM0002;Stage.Equesis Creek near the mouth@08NM0002;Water Temp.Logger@08NM0002
+08NM0012,Mission Creek above Gordon Drive,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.MissionaboveGordonDr@08NM0012;Stage.Real-time@08NM0012;Water Temp.Logger_New@08NM0012
+08NM0026,Naswhito Creek near the Mouth,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Nashwito Discharge Derived@08NM0026;Stage.real-time logger@08NM0026;Water Temp.Logger@08NM0026
+08NM0004,Shorts Creek at the Canyon,inactive,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@08NM151-HDS;Stage.Logger@08NM151-HDS;Water Temp.Logger@08NM151-HDS
+08NM0047,Shuttleworth Creek at Maple Street,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.calculated@08NM0047;Stage.Calculated@08NM0047;Water Temp.Logger.Realtime@08NM0047
+08NM0005,Upper Vernon Creek below Swalwell Lake,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@08NM0005;Stage.Corrected@08NM0005;Water Temp.new real-time logger@08NM0005
+08NM0003,Vaseux Creek near the Mouth,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.calculated@08NM0003;Stage.calculated@08NM0003;Water Temp.Logger@08NM0003
+08NM0033,Whiteman Creek near Mouth,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Discharge@08NM0033;Stage.All stage@08NM0033;Water Temp.New Logger@08NM0033
+08NM0010,McDougall Creek near Mouth,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.McDougall at Jennens@08NM0010;Stage.Calculated@08NM0010;Water Temp.real-time logger@08NM0010
+08NM0053,Trepanier Creek,Active,Stage.Telemetry;Discharge.Telemetry;TW.Telemetry,Timestamp,Timestamp;Stage.Calculated@08NM0053;Discharge.Trepanier Creek@08NM0053;Water Temp.real-time logger@08NM0053
+08NM0048,Shingle Creek at Lower Irrigation Dam,inactive,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@08NM706;Stage.Calculated@08NM706;Water Temp.Logger.Realtime@08NM706
+08NM0052,Powers Creek,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@08NM0052;Stage.Logger@08NM0052;Water Temp.Logger@08NM0052
+08NM0054,Peachland Creek,Active,Stage.Telemetry;TW.Telemetry;Discharge.Telemetry,Timestamp,Timestamp;Stage.Peachland Creek@08NM0054;Water Temp.real-time logger@08NM0054;Discharge.Peachland Creek@08NM0054
+08NM0049,Naramata Creek,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@08NM0049;Stage.Calculated@08NM0049;Water Temp.Logger@08NM0049
+08NM0051,McLean Creek,Active,Stage.Telemetry;TW.Telemetry;Discharge.Telemetry,Timestamp,Timestamp;Stage.Calculated@08NM0051;Water Temp.Logger@08NM0051;Discharge.Calculated@08NM0051
+08NM0050,Deep Creek,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Deep@08NM0050;Stage.Logger@08NM0050;Water Temp.Logger@08NM0050
+08NM0065,Shorts Creek,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.ShortsatFintry@08NM0065;Stage.Calculated@08NM0065;Water Temp.GOES real time@08NM0065
+08NM0048,Shingle Creek at Lower Irrigation Dam,active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@08NM706;Stage.Calculated@08NM706;Water Temp.Logger.Realtime@08NM706
+08NM0077,Ewer Creek at Siwash Rock Main Bridge,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Ewer@08NM725;Stage.real-time logger@08NM725;Water Temp.real-time logger@08NM725
+08NM0076,Equesis Creek at Six Mile Creek Bridge,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Equesis Creek at six mile cr bridge@08NM726;Stage.real-time logger@08NM726;Water Temp.real-time logger@08NM726
+08NM0074,Naswhito Creek above Jealous Fruits Pumphouse,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.NaswhitoAbovePump@08NM727;Stage.real-time logger@08NM727;Water Temp.real-time logger@08NM727
+08NM0075,Irish Creek at Westside Road,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Irish Creek@08NM728;Stage.Irish Creek@08NM728;Water Temp.real-time logger@08NM728
+08NM0067,Shuttleworth Creek at 6 km upstream of Okanagan River,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@08NM731;Stage.Calculated@08NM731;Water Temp.Logger.DataGarrison@08NM731
+08NM0073,Scotty Creek at Sunset Ranch,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@08NM732;Stage.Calculated@08NM732;Water Temp.Real-time raw@08NM732
+08LC0005,Bessette Creek near Horner Road,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@BES1;Stage.Calculated@BES1;Water Temp.All@BES1
+08LC0006,Bessette Creek at Whitevale Road-Shuswap Ave,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@BES2B;Stage.Calculated@BES2B;Water Temp.Logger@BES2B
+08NM0072,Kefee Creek at Spland Rd,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@08NM733;Stage.Calculated@08NM733;Water Temp.Real-time raw@08NM733
+08LG0020,Upper Nicola River at ward bridge,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@08NM735;Stage.Calculated@08NM735;Water Temp.real-time logger@08NM735
+08LG0018,Beak Creek,Active,Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Stage.Calculated@08NM736;Water Temp.real-time logger@08NM736
+08LG0019,Spaxmn Creek above S Douglas Lake St,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@08NM737;Stage.Calculated@08NM737;Water Temp.real-time logger@08NM737
+08NM0066,Vaseux Creek at the Canyon,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.Calculated@08NM708;Stage.Calculated.DataGarrison@08NM708;Water Temp.Logger.DataGarrison@08NM708
+08NM0069,Shingle Creek at Gabriel Fields,Active,Discharge.Telemetry;Stage.Telemetry;TW.Telemetry,Timestamp,Timestamp;Discharge.calculated@08NM710;Stage.Logger.DataGarrison@08NM710;Water Temp.Logger.DataGarrison@08NM710

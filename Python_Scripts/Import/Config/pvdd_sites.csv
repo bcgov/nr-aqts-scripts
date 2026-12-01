@@ -1,0 +1,5 @@
+site,file_filt,active,ts_sets,index_col,dat_cols
+08MG0001,Lillooet River at Forest Service Road,Active,HG.Telemetry;HG.Telemetry2;QR.Telemetry,Timestamp,Timestamp;HG.WTRLVL_PLS@Lillooet River at Forest Service Road;HG.WTRLVL_RLS@Lillooet River at Forest Service Road;QR.Active@Lillooet River at Forest Service Road
+08MG0003,Green_River_,Active,HG.Telemetry;QR.Telemetry,Timestamp,Timestamp;Stage.Active@Green_River;Discharge.Discharge@Green_River
+08MG0004,Miller_Cr_,Active,HG.Telemetry;QR.Telemetry,Timestamp,Timestamp;Stage.Active@Miller_Cr;Discharge.Active@Miller_Cr
+08MG0005,Birken_Owl,Active,HG.Telemetry;QR.Telemetry;TW.Telemetry,Timestamp,Timestamp;Stage.Active@Birken_Owl;Discharge.Active@Birken_Owl;Water Temp.Active@Birken_Owl

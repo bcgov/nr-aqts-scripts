@@ -1,0 +1,3 @@
+﻿site,file_filter,active,ts_sets,index_col,dat_cols
+VI-014,cainridgerun,Active,TA.Telemetry;RH.Telemetry;Baro Press.Telemetry;WSpd Avg.Telemetry;Wind Dir.Telemetry;Peak Wind Vel.Telemetry;Peak Wind Dir.Telemetry;PP.Telemetry;PC.Telemetry;SD.Telemetry;SW.Telemetry,DateTime,DateTime;Air_Temp;RH;BP;Wind_Speed;Wind_Dir;Pk_Wind_Speed;Pk_Wind_Dir;PP_Tipper;PC_Raw_Pipe;Snow_Depth;SWE
+VI-015,lowercain,Active,TA.Telemetry;RH.Telemetry;Baro Press.Telemetry;WSpd Avg.Telemetry;Wind Dir.Telemetry;Peak Wind Vel.Telemetry;Peak Wind Dir.Telemetry;PP.Telemetry;PC.Telemetry;SD.Telemetry;SW.Telemetry,DateTime,DateTime;Air_Temp;RH;BP;Wind_Speed;Wind_Dir;Pk_Wind_Speed;Pk_Wind_Dir;PP_Tipper;PC_Raw_Pipe;Snow_Depth;SWE
