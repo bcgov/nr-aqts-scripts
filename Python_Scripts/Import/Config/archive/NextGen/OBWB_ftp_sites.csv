@@ -1,0 +1,9 @@
+site,fileFilter,active,datasets,indexCol,columnIndex
+08NM0002,Discharge.Calculated@08NM161-HDS,Active,QR.Telemetry@08NM0002,0,0;1
+08NM0002,Stage.Calculated@08NM161-HDS,Active,HG.Telemetry@08NM0002,0,0;1
+08NM0002,Water Temp.Logger@08NM161-HDS,Active,TW.Telemetry@08NM0002,0,0;1
+08NM0003,Discharge.calculated@08NM246-HDS,Active,QR.Telemetry@08NM0003,0,0;1
+08NM0003,Stage.calculated@08NM246-HDS,Active,HG.Telemetry@08NM0003,0,0;1
+08NM0003,Water Temp.Logger@08NM246-HDS,Active,TW.Telemetry@08NM0003,0,0;1
+08NM0034,Water Level.Logger@08NM709,no,HG.Telemetry@08NM0034,0,0;1
+08NM0034,Water Temp.Logger@08NM709,no,TW.Telemetry@08NM0034,0,0;1

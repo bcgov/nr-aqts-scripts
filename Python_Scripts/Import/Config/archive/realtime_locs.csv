@@ -1,0 +1,66 @@
+locId,locName,locParams
+08MH0002,Fraser River at Manson Pump Station,Stage
+08MH0001,Fraser River at 192 Monitoring Station,Stage
+08HB0013,Stamp River at Robertson Creek Hatchery,Stage
+08HB0022,Black Creek at Miracle Beach Drive,Stage
+08HA0018,San Juan River at Bear Creek Main Bridge Crossing,Stage
+08HC0003,Close Creek on Meare's Island,Discharge
+08HB0010,Nanoose Creek near HWY 19 Crossing,Stage
+08HA0022,Koksilah River at Trestle,Stage
+08NM0003,Vaseux Creek near the Mouth,Stage
+08NM0034,Ellison Lake near Outlet,Stage
+08NM0004,Shorts Creek at the Canyon,
+08NM0005,Upper Vernon Creek below Swalwell Lake,
+08NM0032,Middle Vernon Creek at Reimche Road,Stage
+08NM0002,Equesis Creek near the Mouth,Stage
+08HB0007,Haslam Creek near Rail Bridge,Stage
+08HB0021,French Creek at ds of Barclay Cres,Stage
+08JC0018,McMillan Creek us of storm water outfall,Stage
+08JC0019,McMillan Creek at of storm water outfall,Stage
+08JC0020,McMillan Creek ds of storm water outfall,Stage
+08JC0008,Chilako River Upstream of Hwy 16 Bridge,Stage
+08MH0003,Pitt River at Fenton Pump Station,Stage
+08MH0004,Alouette River Pump Station - City of Pitt Meadows,Stage
+08MH0005,Fraser River at Baynes Pump Station,Stage
+08MH0006,168 Street Canal,Stage
+08MH0007,192 Street South,Stage
+08MH0008,68 Avenue Ditch,Stage
+08MH0009,Archibald Creek at 142 Street,Stage
+08MH0010,Bear Creek at 152 Street,Stage
+08MH0011,Bear Creek at King George Highway,Stage
+08MH0012,Chantrell Creek at 32 Avenue,Stage
+08MH0013,Elgin Creek at 32 Avenue,Stage
+08MH0014,Latimer Creek at 192 Avenue,Stage
+08MH0015,Latimer Creek at Harvie Road,Stage
+08MH0016,Little Campbell Creek at 12 Avenue,Stage
+08MH0017,Mahood Creek at 144 Street,Stage
+08MH0018,Morgan Creek at 160 Street,Stage
+08MH0019,Nicomekl River Down river of the seadam,Stage
+08MH0020,Nicomekl River in Surrey at upstream side of sea dam,Stage
+08MH0021,North Creek Streamflow and Water Quality Gauge,Stage
+08MH0022,Quibble Creek at 88 Avenue,Stage
+08MH0023,Serpentine River at 104 Avenue,Stage
+08MH0024,Serpentine River at 168 Street,Stage
+08MH0025,Serpentine River at Highway 10,Stage
+08MH0026,Surrey Slope Stability Monitoring,Stage
+08MG0001,Lillooet River at FSR,Stage
+CC-002,Mt. Maya,SD
+SC-001,Mt. Cayley,SD
+CC-003,Clayton Falls,SD
+HG-001,Rennell Pass,SD
+HG-003,Datlaman Pass,SD
+VI-008,Stephanie 3,SD
+VI-012,Mt. Cain Ancillary,SD
+CC-001,East Buxton,SD
+CC-005,Ape Lake,SD
+CC-006,Machmell,SD
+CC-004,Machmell-Kliniklini,SD
+VI-013,Mt. Arrowsmith,SD
+SC-002,Tetrahedron,SD
+FK_High_Elev_Snow,Forrest Kerr High Elevation Snow,SD
+FK_Mid_Elev_Snow,Forrest Kerr Mid Elevation Snow,SD
+4D10P,Tumeka Creek,SD
+VI-015,Cain Lower,SD
+CC-016,Homathko,SD
+CC-017,Kliniklini,SD
+VI-018,Perseverence,SD

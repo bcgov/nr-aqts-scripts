@@ -1,0 +1,4 @@
+site,fileFilter,active,ts_sets,index_col,dat_cols
+4D17P,FK_High,Active,PC.Working;SW.Working;SD.Telemetry;TA.Working,DateTime,DateTime;Precip Cumul.Corrected@FK_High_Elev_Snow;SWE.Active@FK_High_Elev_Snow;Snow Depth.sr50@FK_High_Elev_Snow;Air Temp.sr50at@FK_High_Elev_Snow
+4D16P,FK_Mid,Active,PC.Working;SW.Working;SD.Telemetry;TA.Working,DateTime,DateTime;Precip Cumul.Primary_Corrected@FK_Mid_Elev_Snow;SWE.Active@FK_Mid_Elev_Snow;Snow Depth.sr50@FK_Mid_Elev_Snow;Air Temp.sr50at@FK_Mid_Elev_Snow
+4D10P,Tumeka,Active,PC.Working;SW.Working;SD.Telemetry;TA.Working,DateTime,DateTime;Precip Cumul.Corrected@Tumeka Creek;SWE.SWE@Tumeka Creek;Snow Depth.sr50@Tumeka Creek;Air Temp.sr50temp@Tumeka Creek

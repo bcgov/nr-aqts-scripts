@@ -1,0 +1,16 @@
+.env
+
+/Data/*
+!/Data/Temp/BCHydro_Loc_List_PROD.csv
+!/Data/Temp/bch_qc_codes.csv
+
+/Batch_Files/*
+!/Batch_Files/Batch Files.txt
+
+/AQ_Logs/*
+
+Python_Scripts/Import/Config/bcmoe_key*
+Python_Scripts/Aq_Alerts/gw_contacts.csv
+
+
+*/__pycache__
